@@ -16,7 +16,6 @@ module.exports = {
     },
     module: {
         rules: [
-            // SCSS + CSS
             {
                 test: /\.s?css$/i,
                 use: [
@@ -29,13 +28,13 @@ module.exports = {
                     'sass-loader'
                 ]
             },
-            // Шрифти
+            
             {
                 test: /\.(woff2?|ttf|otf|eot)$/i,
                 type: 'asset/resource',
                 generator: { filename: 'assets/fonts/[name].[hash:8][ext]' }
             },
-            // Зображення
+
             {
                 test: /\.(png|jpe?g|gif|svg|webp)$/i,
                 type: 'asset/resource',
